@@ -40,6 +40,30 @@ Thumbs.db
 llm/graph/tools/google/google_auth.json
 llm/graph/tools/google/token.json
 llm/graph/habits/habits.db
+sunday_checkpoints.sqlite
 sunday_checkpoints.sqlite-shm
 sunday_checkpoints.sqlite-wal
 llm/services/user_locations.json
+
+# Sensitive local data / personal info
+**/*.vcf
+**/*.json
+!package*.json
+!tsconfig.json
+!eslint.config.mjs
+!frontend/**/package*.json
+!frontend/**/tsconfig.json
+!llm/config/*.example.json
+!integrations/whatsapp/README.md
+!integrations/whatsapp/package.json
+!integrations/whatsapp/package-lock.json
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.sqlite
+*.sqlite-* 
