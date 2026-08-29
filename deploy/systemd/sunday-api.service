@@ -1,0 +1,17 @@
+[Unit]
+Description=Sunday Brain API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sirius
+WorkingDirectory=/home/sirius/apps/sunday
+EnvironmentFile=-/home/sirius/apps/sunday/.env
+ExecStart=/home/sirius/apps/sunday/env/bin/python -m uvicorn llm.api:app --host 0.0.0.0 --port 8000
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

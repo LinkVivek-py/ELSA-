@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+contacts.vcf
+# Virtual Environment
+venv/
+.venv/
+env/
+.env
+node_modules
+# Editor directories
+.vscode/
+.idea/
+*.db
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Project specific
+llm/graph/tools/google/google_auth.json
+llm/graph/tools/google/token.json
+llm/graph/habits/habits.db
+sunday_checkpoints.sqlite-shm
+sunday_checkpoints.sqlite-wal
+llm/services/user_locations.json

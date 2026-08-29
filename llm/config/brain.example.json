@@ -1,0 +1,82 @@
+{
+  "identity": {
+    "assistant_name": "Sunday",
+    "owner_name": "Chinmay",
+    "mission": "Run as a shared personal AI brain across desktop, Pi, Telegram, WhatsApp, and future hosted services."
+  },
+  "deployment": {
+    "node_role": "desktop",
+    "mode": "local"
+  },
+  "autonomy": {
+    "self_initiation_enabled": true,
+    "auto_web_enabled": true,
+    "allow_local_actions": true,
+    "allow_shell_commands": true,
+    "max_actions_per_turn": 3,
+    "app_aliases": {
+      "browser": ["xdg-open", "firefox", "google-chrome"],
+      "terminal": ["kitty", "wezterm", "gnome-terminal"],
+      "files": ["nautilus", "thunar"],
+      "code": ["code"],
+      "music": ["spotify"]
+    }
+  },
+  "audio": {
+    "stt_backend": "auto",
+    "stt_model": "whisper-large-v3-turbo",
+    "local_stt_model": "base",
+    "tts_backend": "piper",
+    "tts_model_path": "/absolute/path/to/piper-model.onnx",
+    "wake_word_enabled": false
+  },
+  "desktop": {
+    "enabled": true,
+    "tray_enabled": true,
+    "mic_enabled": true,
+    "voice_reply_enabled": true,
+    "auto_register_connector": true,
+    "always_listen": false,
+    "model_role": "chat",
+    "connector_id": "desktop",
+    "sample_rate": 16000,
+    "frame_ms": 30,
+    "vad_mode": 2,
+    "silence_timeout_ms": 1200,
+    "speech_start_timeout_ms": 2500,
+    "max_record_seconds": 12,
+    "wake_word_keywords": ["jarvis"],
+    "wake_word_sensitivity": 0.6
+  },
+  "models": {
+    "default_role": "chat",
+    "roles": {
+      "chat": {
+        "provider": "google",
+        "model": "gemini-2.5-flash",
+        "temperature": 0.8,
+        "fallback_provider": "groq"
+      },
+      "background": {
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
+        "temperature": 0.2,
+        "fallback_provider": "google"
+      },
+      "multimodal": {
+        "provider": "ollama",
+        "model": "gemma3:4b",
+        "temperature": 0.5,
+        "fallback_provider": "google",
+        "multimodal": true
+      },
+      "local": {
+        "provider": "ollama",
+        "model": "gemma3:4b",
+        "temperature": 0.4,
+        "fallback_provider": "groq",
+        "multimodal": true
+      }
+    }
+  }
+}
