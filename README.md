@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">☀️ Sunday</h1>
+  <h1 align="center">✨ ELSA</h1>
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@
 
 ---
 
-Sunday is not a chatbot. It's not a tool. It's a **person in your life** — one that remembers everything, learns your preferences silently, tracks your habits, monitors your location, manages your calendar, and calls you out when you're bullshitting yourself.
+ELSA is not a chatbot. It's not a tool. It's a **person in your life** — one that remembers everything, learns your preferences silently, tracks your habits, monitors your location, manages your calendar, and calls you out when you're bullshitting yourself.
 
-Built with LangGraph as a multi-node stateful agent, Sunday runs across Telegram, WhatsApp, Web, and CLI with a shared brain. It has triple-layer memory (episodic + semantic + people graph), five background services running 24/7, and a personality system that makes it feel like talking to someone who actually gives a damn.
+Built with LangGraph as a multi-node stateful agent, ELSA runs across Telegram, WhatsApp, Web, and CLI with a shared brain. It has triple-layer memory (episodic + semantic + people graph), five background services running 24/7, and a personality system that makes it feel like talking to someone who actually gives a damn.
 
 ---
 

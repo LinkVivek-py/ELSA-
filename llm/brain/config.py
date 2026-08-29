@@ -94,7 +94,7 @@ def _default_model_name(provider: str) -> str:
 
 
 class BrainIdentityConfig(BaseModel):
-    assistant_name: str = Field(default_factory=lambda: os.getenv("BRAIN_NAME", "Sunday"))
+    assistant_name: str = Field(default_factory=lambda: os.getenv("BRAIN_NAME", "ELSA"))
     owner_name: str = Field(default_factory=lambda: os.getenv("BRAIN_OWNER_NAME", "Chinmay"))
     mission: str = Field(
         default_factory=lambda: os.getenv(

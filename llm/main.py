@@ -15,7 +15,7 @@ from llm.brain.runtime import BrainChatInput, get_brain_runtime
 
 def main():
     runtime = get_brain_runtime(start=True)
-    logger.info("Sunday Agent Initialized. Type 'quit' to exit.")
+    logger.info("ELSA Agent Initialized. Type 'quit' to exit.")
     try:
         while True:
             user_input = input("You: ")
@@ -33,7 +33,7 @@ def main():
                 )
             )
             if result.response:
-                print(f"Sunday: {result.response}")
+                print(f"ELSA: {result.response}")
     finally:
         runtime.stop()
 

@@ -1,4 +1,4 @@
-# Sunday LLM Agent
+# ELSA LLM Agent
 
 ## Setup
 
@@ -39,5 +39,5 @@ You can access the interactive documentation at `http://localhost:8000/docs`.
 ```bash
 curl -X POST "http://localhost:8000/chat" \
      -H "Content-Type: application/json" \
-     -d '{"message": "Hello Sunday", "thread_id": "test-1"}'
+     -d '{"message": "Hello ELSA", "thread_id": "test-1"}'
 ```
